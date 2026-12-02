@@ -15,9 +15,8 @@ DB_PASSWORD = os.getenv("DB_PASSWORD")
 
 DATABASE_URL = (f"mysql+pymysql://{DB_USER}:{DB_PASSWORD}"f"@{DB_HOST}:{DB_PORT}/{DB_NAME}")
 
-engine = create_engine(DATABASE_URL,echo=True)
+engine = create_engine(DATABASE_URL, echo=os.getenv("SQL_ECHO", "false").lower() == "true")
 SessionLocal = sessionmaker(bind=engine,autoflush=False,autocommit=False)
-print("TABLES:",Base.metadata.tables.keys())
 #Base.metadata.create_all(engine)
 
 def get_db():

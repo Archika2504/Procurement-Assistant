@@ -19,6 +19,13 @@ dependencies = [
     "uvicorn>=0.39.0",
 ]
 
+[project.scripts]
+procurement-chat = "procurement_assistant.llm.service:run_chat"
+build-policy-index = "procurement_assistant.rag.build_vector_store:build_vector_store"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
 [build-system]
 requires = ["uv_build>=0.12.2,<0.13.0"]
 build-backend = "uv_build"
