@@ -1,0 +1,24 @@
+[project]
+name = "procurement-assistant"
+version = "0.1.0"
+description = "AI-powered Procurement Assistant"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.19.1",
+    "faiss-cpu>=1.15.0",
+    "fastapi>=0.128.8",
+    "langchain-community>=0.4.2",
+    "langchain-openai>=1.5.1",
+    "langchain-text-splitters>=1.1.2",
+    "openai>=3.1.0",
+    "pymysql>=1.2.0",
+    "pypdf>=6.16.1",
+    "python-dotenv>=1.2.2",
+    "sqlalchemy>=2.0.52",
+    "uvicorn>=0.39.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.2,<0.13.0"]
+build-backend = "uv_build"

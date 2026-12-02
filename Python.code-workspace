@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../../python fastapi "
+		},
+		{
+			"path": "../../../../fastapilearning"
+		},
+		{
+			"path": "../../.."
+		}
+	],
+	"settings": {
+		"python-envs.defaultEnvManager": "ms-python.python:system"
+	}
+}
